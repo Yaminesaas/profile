@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;500;700");
+
+body {
+  background-color: #f7f8fb;      /* couleur de fond */
+  color: #1f2937;                 /* couleur du texte */
+  font-family: "Open Sans", Arial, sans-serif; /* police par défaut */
+  font-size: 16px;                /* taille base */
+  line-height: 1.6;               /* hauteur de ligne */
+  margin: 40px;
+}
+
+/* Titres */
+h1, h2, h3 {
+  font-family: "Poppins", system-ui, -apple-system, sans-serif;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: 28px;    /* petits titres = plus élégant */
+  color: #6B72E1;
+}
+
+h2 {
+  font-size: 20px;
+  color: #374151;
+  margin-top: 24px;
+}
+
+/* Liens */
+a {
+  color: #2563eb;               /* bleu */
+  text-decoration: none;        /* pas de soulignement */
+}
+
+a:hover {
+  text-decoration: underline;   /* effet hover demandé */
+}
+
+/* Liste des réseaux (déjà utilisée précédemment) */
+.social-links {
+  list-style: none;
+  display: flex;
+  gap: 14px;
+  padding: 0;
+  margin: 8px 0 0;
+  justify-content: center;
+  gap: 20px;
+}
+.social-links a { font-size: 28px; color: #374151; }
+.social-links a:hover { color: #2563eb; }
+
+/* Image de profil (bonus) */
+img {
+  border-radius: 50%;
+  display: block;
+  margin: 12px 0;
+}
+
+/* Conteneur : centre tout le contenu */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px; /* petite marge à gauche/droite */
+  text-align: center;   /* aligne le texte + éléments au centre */
+}
+
+/* Chaque card (boîte blanche) */
+.card {
+  background: #ffffff;                /* fond blanc */
+  border-radius: 12px;                /* coins arrondis */
+  padding: 24px;                      /* espace interne */
+  margin-bottom: 20px;                /* espace entre les cards */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* ombre légère */
+}
